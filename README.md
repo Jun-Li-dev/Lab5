@@ -1,6 +1,6 @@
 # Lab5
 download the files then you can type one of these few following example commands into your terminal to test if it really works
-Make sure all ports are public
+Make sure all ports are public. Use the files that isn't in the flaskhttpserver folder.
 
 curl -X POST -H "Content-Type: application/json" \
 -d '{"name":"Alice","URI":"http://good.site.com"}' \
